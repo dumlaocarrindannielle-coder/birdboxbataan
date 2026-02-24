@@ -1,0 +1,358 @@
+/* =========================
+   BODY & GLOBAL SETTINGS
+   ========================= */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #0f172a; /* Dark navy background */
+    color: #f1f5f9; /* Light text */
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================
+   NAVIGATION
+   ========================= */
+nav {
+    background: #111827; /* Darker nav bar */
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #f1f5f9;
+}
+
+nav .logo {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.nav-links a {
+    color: #cbd5e1; /* Soft gray for inactive links */
+    margin-left: 15px;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: #06b6d4; /* Cyan accent for active link */
+}
+
+/* =========================
+   HEADER
+   ========================= */
+header {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #f1f5f9;
+    text-align: center;
+    padding: 25px;
+    font-family: 'Poppins', sans-serif;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+/* =========================
+   MAIN
+   ========================= */
+main {
+    padding: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    color: #06b6d4; /* Cyan for section titles */
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   CARDS
+   ========================= */
+.card {
+    background: #1e293b; /* Darker card background */
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-bottom: 15px;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.7);
+}
+
+/* =========================
+   DASHBOARD CARDS
+   ========================= */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 15px;
+}
+
+.summary-card .summary-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.summary-card.highlight .today {
+    font-size: 36px;
+    padding: 20px;
+    text-align: center;
+    background: #065f46; /* Emerald pop */
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.summary-card.highlight .week-month-container {
+    display: flex;
+    gap: 10px;
+}
+
+.summary-card.highlight .week-month-container div {
+    flex: 1;
+    font-size: 20px;
+    padding: 12px;
+    text-align: center;
+    background: #047857; /* Darker emerald */
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+}
+
+.summary-card.highlight .week-month-container div:hover {
+    transform: scale(1.1);
+}
+
+/* Other cards */
+.summary-card:not(.highlight) .summary-grid div {
+    padding: 30px;
+    font-size: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #1e3a8a; /* Dark blue */
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* Labels & values */
+.label { 
+    display: block; 
+    font-size: 12px; 
+    color: #94a3b8; /* light gray */
+    margin-bottom: 5px; 
+}
+.value { 
+    font-weight: 700; 
+    color: #06b6d4; /* Cyan pop */ 
+}
+
+/* =========================
+   MISSION LOGS
+   ========================= */
+#logInput {
+    width: 100%;
+    min-height: 40px;
+    max-height: 200px;
+    padding: 12px 15px;
+    border-radius: 14px;
+    border: 1px solid #374151;
+    resize: none;
+    overflow-y: auto;
+    background: #1e293b;
+    color: #f1f5f9;
+}
+
+.log-entry {
+    background: #1e293b;
+    padding: 12px 15px;
+    border-radius: 14px;
+    margin-top: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    transition: transform 0.2s;
+}
+
+.log-entry:hover {
+    transform: translateY(-2px);
+}
+
+.log-entry strong { color: #06b6d4; }
+.log-entry small { display: block; margin-top: 4px; color: #94a3b8; }
+
+/* =========================
+   BUTTONS
+   ========================= */
+button {
+    background: #06b6d4;
+    color: #f1f5f9;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+button:disabled { cursor: not-allowed; opacity: 0.5; }
+
+/* =========================
+   VIDEO & MAP
+   ========================= */
+video { width: 100%; background: black; border-radius: 10px; }
+#leafletMap { height: 400px; border-radius: 12px; }
+
+/* =========================
+   SECTIONS
+   ========================= */
+.content-section { display: none; }
+.content-section.active { display: block; }
+
+/* =========================
+   LOGIN CARD
+   ========================= */
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #374151;
+    background: #1e293b;
+    color: #f1f5f9;
+    font-family: 'Inter', sans-serif;
+}
+
+.warning { color: #f87171; font-size: 13px; } /* Red warning */
+
+/* =========================
+   FOOTER
+   ========================= */
+footer {
+    background: #111827;
+    color: #f1f5f9;
+    text-align: center;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+/* =======================
+   GLASS EFFECT / CARDS
+======================= */
+.card {
+    background: rgba(31, 46, 46, 0.85); /* semi-transparent */
+    backdrop-filter: blur(10px); /* glass blur */
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow:
+        0px 4px 12px rgba(0, 0, 0, 0.5),
+        0px 0px 10px rgba(45, 212, 191, 0.2); /* soft accent glow */
+    border: 1px solid rgba(45, 212, 191, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow:
+        0px 8px 18px rgba(0, 0, 0, 0.6),
+        0px 0px 16px rgba(45, 212, 191, 0.45); /* stronger glow */
+}
+
+/* =======================
+   BUTTON EFFECTS
+======================= */
+button {
+    background: #2dd4bf;
+    color: #0f1a1c;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.4);
+}
+
+button:hover {
+    background: #38bdf8;
+    transform: scale(1.08);
+    box-shadow: 
+        0px 6px 14px rgba(0,0,0,0.5),
+        0px 0px 10px rgba(56, 221, 248, 0.65); /* cyan glow */
+}
+
+/* =======================
+   NAVIGATION LINKS
+======================= */
+.nav-links a:hover,
+.nav-links a.active {
+    color: #38bdf8;
+    text-shadow: 0px 0px 6px rgba(56, 221, 248, 0.6); /* soft glow */
+    transition: 0.3s ease;
+}
+
+/* =======================
+   LOG ENTRY EFFECTS
+======================= */
+.log-entry {
+    background: rgba(31, 46, 46, 0.75);
+    border-radius: 14px;
+    padding: 12px 15px;
+    box-shadow:
+        0px 3px 6px rgba(0,0,0,0.4),
+        0px 0px 8px rgba(45, 212, 191, 0.25);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.log-entry:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0px 6px 10px rgba(0,0,0,0.6),
+        0px 0px 12px rgba(45, 212, 191, 0.5);
+}
+
+/* =======================
+   TREND CHART NEON LINE (optional)
+======================= */
+#trendChart {
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.5),
+                0px 0px 10px rgba(38, 204, 206, 0.6);
+    border-radius: 10px;
+}
+.main-title {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.sub-title {
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 8px;
+    color: #cbd5e1;
+}
+
+#logInput {
+    min-height: 45px;
+    max-height: 250px;
+    resize: none;
+    overflow-y: auto;
+}
